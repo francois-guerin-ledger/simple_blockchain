@@ -1,0 +1,24 @@
+meta {
+  name: Add transaction
+  type: http
+  seq: 2
+}
+
+post {
+  url: {{baseUrl}}/add-transaction
+  body: json
+  auth: none
+}
+
+body:json {
+  {
+    "from": "Alice",
+    "to": "Bob",
+    "amount": 10
+  }
+}
+
+docs {
+  Ajoute une transaction dans la mempool. La transaction est transmise en JSON
+  dans le corps de la requête.
+}

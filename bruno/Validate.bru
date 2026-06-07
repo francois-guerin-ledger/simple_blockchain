@@ -1,0 +1,17 @@
+meta {
+  name: Validate
+  type: http
+  seq: 7
+}
+
+get {
+  url: {{baseUrl}}/validate
+  body: none
+  auth: none
+}
+
+docs {
+  Vérifie l'intégrité de la blockchain (Module J). Renvoie un objet JSON dont le
+  champ "valide" vaut true ou false. Tant que isChainValid n'est pas
+  implémentée, renvoie un message TODO avec un code 501.
+}

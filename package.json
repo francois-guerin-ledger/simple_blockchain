@@ -1,0 +1,19 @@
+{
+  "name": "simple-blockchain",
+  "version": "0.1.0",
+  "description": "Mini-blockchain pedagogique avec API HTTP",
+  "main": "index.js",
+  "scripts": {
+    "start": "node index.js",
+    "test": "node test/index.js",
+    "api:test": "cd bruno && bru run -r --env Local"
+  },
+  "license": "UNLICENSED",
+  "private": true,
+  "dependencies": {
+    "express": "^4.19.2"
+  },
+  "devDependencies": {
+    "@usebruno/cli": "^3.4.2"
+  }
+}

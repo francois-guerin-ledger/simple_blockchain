@@ -1,0 +1,43 @@
+[
+  {
+    "index": 0,
+    "timestamp": "2024-01-01T00:00:00.000Z",
+    "transactions": [],
+    "previousHash": "0",
+    "nonce": 0,
+    "hash": "GENESIS"
+  },
+  {
+    "index": 1,
+    "timestamp": "2024-01-01T10:15:00.000Z",
+    "transactions": [
+      {
+        "from": "Alice",
+        "to": "Bob",
+        "amount": 10
+      },
+      {
+        "from": "Bob",
+        "to": "Charlie",
+        "amount": 3
+      }
+    ],
+    "previousHash": "GENESIS",
+    "nonce": 10822,
+    "hash": "000fc34047d080338ee27ebc3dc5b5b8a5ea639c90cfb37aa7400c2043bef0d4"
+  },
+  {
+    "index": 2,
+    "timestamp": "2024-01-01T11:30:00.000Z",
+    "transactions": [
+      {
+        "from": "Charlie",
+        "to": "Alice",
+        "amount": 5
+      }
+    ],
+    "previousHash": "000fc34047d080338ee27ebc3dc5b5b8a5ea639c90cfb37aa7400c2043bef0d4",
+    "nonce": 11201,
+    "hash": "000a3816fd9f47e914c3ebae3bd838982641e391cbb3cf9f572d4b691c58457c"
+  }
+]

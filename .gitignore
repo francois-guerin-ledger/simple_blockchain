@@ -1,0 +1,11 @@
+# Dependances installees par npm (jamais versionnees)
+node_modules/
+
+# La blockchain "reelle" sauvegardee pendant que le serveur tourne.
+# On ne la versionne pas : c'est une donnee, pas du code.
+# Un exemple lisible est fourni dans data/chain.example.json.
+data/chain.json
+
+# Fichiers systeme / editeur
+.DS_Store
+*.log

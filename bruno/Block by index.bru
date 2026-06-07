@@ -1,0 +1,16 @@
+meta {
+  name: Block by index
+  type: http
+  seq: 5
+}
+
+get {
+  url: {{baseUrl}}/blocks/0
+  body: none
+  auth: none
+}
+
+docs {
+  Un bloc précis, identifié par son numéro (index). Le bloc de genèse porte le
+  numéro 0. Renvoie une erreur 404 si aucun bloc ne porte ce numéro.
+}

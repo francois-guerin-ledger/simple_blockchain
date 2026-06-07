@@ -1,0 +1,17 @@
+meta {
+  name: Start miner
+  type: http
+  seq: 8
+}
+
+post {
+  url: {{baseUrl}}/admin/start-miner
+  body: none
+  auth: none
+}
+
+docs {
+  Démarre le faux mineur. Toutes les 5 secondes, s'il existe des transactions en
+  attente, il fabrique un bloc, le mine, l'ajoute à la chaîne et déclenche la
+  sauvegarde.
+}
